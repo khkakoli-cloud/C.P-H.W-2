@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <body>
+    <!--Slide show-->
+    <h1>Resturant Slideshow</h1>
+     <section>
+      <img class ="mySlides" src="download (1).jfif" height="500px">
+      <img class ="mySlides" src="download (2).jfif" height="500px">
+      <img class ="mySlides" src="download (3).jfif" height="500px">
+      <img class ="mySlides" src="download (4).jfif" height="500px">
+      <img class ="mySlides" src="download.jfif" height="500px">
+     </section>
+    </body>
+    <script>
+        // Automatic slideshow - change every 3 seonds
+        var myIndex = 0;
+        carousel();
+        function carousel(){
+            var i;
+            var x = document.getElementsByClassName("mySlides");
+            for (i = 0; i < x.length; i++){
+                x[i].style.display = "none";
+            }
+            myIndex++;
+            if(myIndex > x.length)
+            {myIndex = 1}
+            x[myIndex - 1].style.display = "block";
+            setTimeout(carousel,3000);
+        }
+    </script>
+</html>
